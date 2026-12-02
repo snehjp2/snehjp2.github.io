@@ -86,8 +86,9 @@ author:
   location         : "Chicago"
   employer         :
   # pubmed           : "https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
-  # googlescholar    : "hhttps://scholar.google.com/citations?hl=en&authuser=1&user=YQS7ka8AAAAJ"
-  email            : "pandya.sne@northeastern.edu"
+  googlescholar    : "https://scholar.google.com/citations?user=YQS7ka8AAAAJ"
+  scix             : "https://scixplorer.org/search?q=author%3A%22Pandya%2C%20Sneh%22&sort=date%20desc"
+  email            : "sneh.pandya@northwestern.edu"
   researchgate     :  # example: "https://www.researchgate.net/profile/yourprofile"
   uri              :
   bitbucket        :
